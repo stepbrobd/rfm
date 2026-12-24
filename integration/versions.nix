@@ -6,7 +6,7 @@ let
   kernels = [
     "linuxPackages_6_12"
     "linuxPackages_6_18"
-    "linuxPackages_7_2"
+    "linuxPackages_7_4"
   ];
 
   pairName = attr: "k" + std.replaceStrings [ "_" ] [ "" ] (std.removePrefix "linuxPackages_" attr);

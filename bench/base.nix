@@ -70,7 +70,6 @@
 
       bcc
       bpftools
-      bpftop
       bpftrace
       libbpf
       tcpdump
